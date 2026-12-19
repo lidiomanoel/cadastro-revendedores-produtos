@@ -1,5 +1,7 @@
 # Cadastro de revendedores (produto)
 
+**Ver online:** https://lidiomanoel.github.io/cadastro-revendedores-produtos/
+
 Protótipo de **cadastro de revendedores de produtos com aprovação manual**, feito pela LIDMAY TECH para a reunião de entendimento do negócio. O produto do cliente ainda não foi definido, então os campos são genéricos.
 
 Versão irmã: [cadastro-revendedores-servicos](https://github.com/lidiomanoel/cadastro-revendedores-servicos).
